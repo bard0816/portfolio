@@ -1,0 +1,26 @@
+
+> bookstore-inventory@2.0.0 test
+> node --test tests/*.test.mjs
+
+✔ real filesystem CLI CRUD and stock ledger, rejects oversell and lock conflict, exports CSV (1373.737523ms)
+✔ add retains metadata and creates explicit opening movement (3.373661ms)
+✔ duplicate immutable SKU rejected without mutation (0.553403ms)
+✔ receive, issue, edit, low stock and precise amounts (0.927126ms)
+✔ insufficient stock, zero quantity and blank movement notes reject atomically (0.575435ms)
+✔ archive only zero stock and restore permits movement (0.676803ms)
+✔ currency, monetary bounds, integer inputs and bad metadata validated (1.119049ms)
+✔ invalid backup sequence, timestamp, impossible movement and duplicate rejected (1.33175ms)
+✔ CSV batch imports quoted fields and opening inventory, conflicts rollback (1.403783ms)
+✔ catalog & ledger exports escape spreadsheet formula injection, preserve data (0.775583ms)
+✔ large valuation is exact BigInt, even beyond Number safe integer (0.434278ms)
+✔ UI add edit stock movement oversell, low filter, archive restore, export and backup (10.54823ms)
+✔ UI bulk import, reload persisted data, conflict rollback, backup restoration (4.493385ms)
+✔ storage write failure and another tab modification block mutations (1.063753ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1549.224851

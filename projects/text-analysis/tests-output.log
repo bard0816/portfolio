@@ -1,0 +1,30 @@
+
+> multilingual-text-analysis@2.0.0 test
+> node --test tests/*.test.mjs
+
+✔ real CLI consumes UTF-8 Japanese document, generates matching context CSV and report JSON, refuses overwrite (382.239649ms)
+✔ English punctuation, exact word frequency and unique words (31.1002ms)
+✔ Chinese without whitespace segments into multiple meaningful dictionary tokens (3.941182ms)
+✔ Japanese repeated token and phrase within sentence (0.683838ms)
+✔ Korean, German and simplified Chinese locale support (1.732973ms)
+✔ combining marks and emoji counted as graphemes, not UTF16 units (1.116874ms)
+✔ case-sensitive mode keeps original capitalization (0.636177ms)
+✔ stop words do not alter raw stats or invent n-grams by joining across removed tokens (1.260193ms)
+✔ n-grams and phrase matches cannot cross sentence boundaries (0.864738ms)
+✔ phrase matching ignores punctuation within ICU sentence; returns original context and UTF16 spans (0.92846ms)
+✔ overlapping phrase matches and no substring match (0.988294ms)
+✔ paragraphs and punctuation-only text do not fabricate word counts (0.946844ms)
+✔ invalid inputs, locale, query and file encoding fail explicitly (11.463924ms)
+✔ CSV escaping protects spreadsheet formulas, JSON omits full text and offsets (1.376431ms)
+✔ 91,000 code unit stress fixture returns complete counts (222.437081ms)
+✔ web flow: paste multilingual text, run analysis, filter frequency, drill down, export and invalidate stale results (46.945103ms)
+✔ web file import, invalid file preserves document, query and filter errors, clear (2.523769ms)
+✔ frequency and concordance pagination, case and stop-word changes invalidate analysis (17.525905ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 549.95115

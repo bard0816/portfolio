@@ -1,0 +1,167 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> bard-portfolio@1.1.0 test:all
+> node verify.mjs
+
+
+=== . ===
+✔ planner project, task CRUD, status movement and actual completion (2.806133ms)
+✔ planner project/date/priority filters and invalid backup (0.640241ms)
+✔ library catalog add edit checkout renew return history archive restore (1.351439ms)
+✔ library invalid dates, duplicate codes, overlapping history and corrupt backup rejected (7.669496ms)
+✔ temperature exact reference points, absolute zero and invalid inputs (0.353872ms)
+✔ clock respects actual time zones and DST (12.392035ms)
+✔ stopwatch pause/resume and countdown deadline (0.356184ms)
+✔ glyph identical/translated masks are equivalent after crop and scale (27.687106ms)
+✔ glyph different shapes yield different overlap; metric bounds and symmetry (7.773422ms)
+✔ glyph blank/full invalid image rejection and alpha composite (1.321444ms)
+✔ image dimensions rejected before native decode; signatures must match MIME (1.589967ms)
+✔ JPEG and lossless WebP dimensions read with bounded headers (0.220662ms)
+✔ fullwidth formula prefixes and control-prefixed strings escaped; negative numbers preserved (0.604418ms)
+✔ CSV column and row limits enforced during parsing (1.821114ms)
+✔ TWSE response limit rejects actual body size and exaggerated Content-Length (7.754052ms)
+✔ all source HTML pages have strict CSP, no inline scripts, external resources or event attributes (3.344562ms)
+✔ planner web handlers: create project/task, board status and filter, reload, export (6.578558ms)
+✔ library web handlers: create, checkout, reject duplicate, return, history export and reload (4.25934ms)
+✔ utilities web handlers update conversion, clocks, stopwatch and countdown (34.69286ms)
+✔ glyph web handlers compare uploaded image data using mocked decoder, export metrics and reset (14.228238ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 217.56612
+
+=== projects/data-tools ===
+✔ search command processes real disk files, exports and refuses overwrite (235.500192ms)
+✔ segmentation command processes CSV from disk, writes labels, invalid request fails (118.356673ms)
+✔ index real provided files; AND search rejects missing terms (4.459155ms)
+✔ phrase not equivalent to separate tokens; case insensitive (0.665399ms)
+✔ BM25 repeated term ranking and excerpts (0.490607ms)
+✔ Unicode text and phrase (0.571498ms)
+✔ Unicode width normalization (0.21969ms)
+✔ empty/punctuation query, invalid modes, limit (0.455765ms)
+✔ add remove clear are reflected in index (0.381272ms)
+✔ duplicate names and invalid imports do not mutate workspace (0.440391ms)
+✔ workspace round trip preserves content and ranking (0.710767ms)
+✔ file size guard and document count (11.233166ms)
+✔ CSV escapes quotes/newline and textual spreadsheet formulas (0.503666ms)
+✔ CSV formula with leading space is neutralized (0.199279ms)
+✔ quoted comma, escaped quote, multiline, CRLF, BOM (2.083448ms)
+✔ invalid CSV rejected: bad widths, unclosed quote, invalid closing quote, duplicate or empty header (0.494903ms)
+✔ numeric columns excludes IDs and missing values (0.431328ms)
+✔ known separated data clusters correctly into groups (1.409656ms)
+✔ deterministic output and scale independence (1.18578ms)
+✔ constant, missing, invalid, duplicate features and k rejected (0.448644ms)
+✔ too few distinct rows rejected (0.260241ms)
+✔ export preserves all rows and labels, escapes risky strings (1.337719ms)
+✔ cluster column name collision handled (0.538199ms)
+✔ negative numeric exports remain numbers but formula strings are escaped (0.396915ms)
+✔ decimal columns exclude hexadecimal and binary literals (0.203105ms)
+✔ spreadsheet injection via whitespace prefix escaped (0.222895ms)
+✔ document search UI flow: import, query, view, export, restore, remove, bad file, empty result (26.18065ms)
+✔ segmentation UI flow: own CSV, choose features, run, chart, export, changed settings, clear (15.179416ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1160.752279
+
+=== projects/semiconductor ===
+✔ all 41 curated records validate, with five distinct manufacturer sources (1.780243ms)
+✔ bad coordinate, duplicate, bogus stage, missing source rejected (0.767031ms)
+✔ Singapore records precisely match three listed companies (0.991058ms)
+✔ Taiwan has nine city-company records not fab count (0.365729ms)
+✔ Intel assembly locations, distinct stage and country filter (0.213721ms)
+✔ multi-company comparison and search combined (0.664688ms)
+✔ counts and cluster preserve all records (12.246016ms)
+✔ projection rejects points outside region and preserves boundaries (0.358098ms)
+✔ CSV carries evidence and safe quoting including negative numeric latitude (0.598048ms)
+✔ empty export is header only (0.273872ms)
+✔ real CLI query and summary (106.827487ms)
+✔ real CLI writes CSV with UTF-8 BOM, source URLs, and refuses overwrite (122.449287ms)
+✔ invalid arguments fail, valid empty query succeeds (400.159296ms)
+✔ real stock CLI consumes disk CSV, computes return, writes analysis and refuses overwrite (138.918395ms)
+✔ stock UI import, date filter, chart, export, backup, clear, restore and error flow (22.710529ms)
+✔ stock UI multi-company comparison and mocked daily API success/failure (9.18397ms)
+✔ CSV supports BOM, commas in quoted price, ROC dates, monthly titles and notes (3.737051ms)
+✔ wrong TWSE symbol rejected, daily CSV selects only requested symbol (0.768374ms)
+✔ adjusted close explicitly selected, cannot be silently substituted (0.427121ms)
+✔ invalid date/price/CSV rejected (0.961223ms)
+✔ merge deduplicates identical observations, rejects price conflicts and invalid sources (8.446572ms)
+✔ daily official schema parser requires coherent date and both instruments (0.639139ms)
+✔ returns, drawdown and sample annualized volatility are computed (0.700712ms)
+✔ MA20/50/200 thresholds, 5/21-session returns, no invented history (1.504388ms)
+✔ range selects basis/instrument and prevents reversed dates (1.403226ms)
+✔ comparison uses common dates, excludes non-overlap, rebases both to 0 (1.123817ms)
+✔ analysis export includes data provenance and protects formula strings (0.538589ms)
+✔ US provider format with MM/DD/YYYY, Close/Last and dollar sign (0.113791ms)
+✔ web handlers render actual record table and summary, query and source drilldown (18.569241ms)
+✔ web company comparison, combined country/stage, plot and reset (6.081261ms)
+✔ web no matches disables export; non-empty download uses filtered CSV (4.393486ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 746.320555
+
+=== projects/bookstore ===
+✔ real filesystem CLI CRUD and stock ledger, rejects oversell and lock conflict, exports CSV (835.691748ms)
+✔ add retains metadata and creates explicit opening movement (2.716148ms)
+✔ duplicate immutable SKU rejected without mutation (1.012179ms)
+✔ receive, issue, edit, low stock and precise amounts (0.670015ms)
+✔ insufficient stock, zero quantity and blank movement notes reject atomically (0.661583ms)
+✔ archive only zero stock and restore permits movement (0.380271ms)
+✔ currency, monetary bounds, integer inputs and bad metadata validated (0.561783ms)
+✔ invalid backup sequence, timestamp, impossible movement and duplicate rejected (0.38642ms)
+✔ CSV batch imports quoted fields and opening inventory, conflicts rollback (1.15176ms)
+✔ catalog & ledger exports escape spreadsheet formula injection, preserve data (0.520612ms)
+✔ large valuation is exact BigInt, even beyond Number safe integer (0.214642ms)
+✔ UI add edit stock movement oversell, low filter, archive restore, export and backup (5.527079ms)
+✔ UI bulk import, reload persisted data, conflict rollback, backup restoration (2.443899ms)
+✔ storage write failure and another tab modification block mutations (0.477647ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 916.236024
+
+=== projects/text-analysis ===
+✔ real CLI consumes UTF-8 Japanese document, generates matching context CSV and report JSON, refuses overwrite (213.22557ms)
+✔ English punctuation, exact word frequency and unique words (10.776529ms)
+✔ Chinese without whitespace segments into multiple meaningful dictionary tokens (1.724789ms)
+✔ Japanese repeated token and phrase within sentence (0.421563ms)
+✔ Korean, German and simplified Chinese locale support (0.702495ms)
+✔ combining marks and emoji counted as graphemes, not UTF16 units (0.323004ms)
+✔ case-sensitive mode keeps original capitalization (0.238628ms)
+✔ stop words do not alter raw stats or invent n-grams by joining across removed tokens (0.456576ms)
+✔ n-grams and phrase matches cannot cross sentence boundaries (0.249324ms)
+✔ phrase matching ignores punctuation within ICU sentence; returns original context and UTF16 spans (0.292008ms)
+✔ overlapping phrase matches and no substring match (0.314923ms)
+✔ paragraphs and punctuation-only text do not fabricate word counts (0.278779ms)
+✔ invalid inputs, locale, query and file encoding fail explicitly (5.890755ms)
+✔ CSV escaping protects spreadsheet formulas, JSON omits full text and offsets (0.506229ms)
+✔ 91,000 code unit stress fixture returns complete counts (115.889279ms)
+✔ web flow: paste multilingual text, run analysis, filter frequency, drill down, export and invalidate stale results (19.144292ms)
+✔ web file import, invalid file preserves document, query and filter errors, clear (1.266441ms)
+✔ frequency and concordance pagination, case and stop-word changes invalidate analysis (5.81446ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.602365
+Built static site: 42 files. Internal links and relative module imports verified.

@@ -1,0 +1,11 @@
+# Validation only; public deployment is intentionally not enabled.
+stages: [test]
+portfolio_validation:
+  stage: test
+  image: node:22
+  script:
+    - npm run test:all
+  artifacts:
+    paths:
+      - site/
+    expire_in: 1 week

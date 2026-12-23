@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+*.csv
+*.lock
+.env
+
+.venv/
+venv/
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.backup.json
+*-backup.json
+*-workspace.json

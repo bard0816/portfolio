@@ -1,0 +1,43 @@
+
+> semiconductor-footprint@4.0.0 test
+> node --test tests/*.test.mjs
+
+✔ all 41 curated records validate, with five distinct manufacturer sources (3.290578ms)
+✔ bad coordinate, duplicate, bogus stage, missing source rejected (0.758095ms)
+✔ Singapore records precisely match three listed companies (2.10286ms)
+✔ Taiwan has nine city-company records not fab count (0.620859ms)
+✔ Intel assembly locations, distinct stage and country filter (0.355985ms)
+✔ multi-company comparison and search combined (1.524081ms)
+✔ counts and cluster preserve all records (22.869334ms)
+✔ projection rejects points outside region and preserves boundaries (0.659354ms)
+✔ CSV carries evidence and safe quoting including negative numeric latitude (1.039217ms)
+✔ empty export is header only (0.487455ms)
+✔ real CLI query and summary (320.791988ms)
+✔ real CLI writes CSV with UTF-8 BOM, source URLs, and refuses overwrite (167.268799ms)
+✔ invalid arguments fail, valid empty query succeeds (581.529408ms)
+✔ real stock CLI consumes disk CSV, computes return, writes analysis and refuses overwrite (263.122961ms)
+✔ stock UI import, date filter, chart, export, backup, clear, restore and error flow (49.837108ms)
+✔ stock UI multi-company comparison and mocked daily API success/failure (7.043754ms)
+✔ CSV supports BOM, commas in quoted price, ROC dates, monthly titles and notes (3.150519ms)
+✔ wrong TWSE symbol rejected, daily CSV selects only requested symbol (0.779539ms)
+✔ adjusted close explicitly selected, cannot be silently substituted (0.42932ms)
+✔ invalid date/price/CSV rejected (1.733921ms)
+✔ merge deduplicates identical observations, rejects price conflicts and invalid sources (10.92198ms)
+✔ daily official schema parser requires coherent date and both instruments (0.537554ms)
+✔ returns, drawdown and sample annualized volatility are computed (0.725617ms)
+✔ MA20/50/200 thresholds, 5/21-session returns, no invented history (2.113435ms)
+✔ range selects basis/instrument and prevents reversed dates (0.732806ms)
+✔ comparison uses common dates, excludes non-overlap, rebases both to 0 (2.756145ms)
+✔ analysis export includes data provenance and protects formula strings (0.561823ms)
+✔ US provider format with MM/DD/YYYY, Close/Last and dollar sign (0.134747ms)
+✔ web handlers render actual record table and summary, query and source drilldown (32.325567ms)
+✔ web company comparison, combined country/stage, plot and reset (10.280461ms)
+✔ web no matches disables export; non-empty download uses filtered CSV (5.065241ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1228.173361

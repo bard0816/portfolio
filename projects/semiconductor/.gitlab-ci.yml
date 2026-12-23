@@ -1,0 +1,8 @@
+# Test only. Do not publish unverified web builds automatically.
+stages:
+  - test
+unit_and_integration:
+  stage: test
+  image: node:22
+  script:
+    - npm test

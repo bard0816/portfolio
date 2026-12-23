@@ -1,0 +1,41 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> test
+> node --test tests/*.test.mjs
+
+✔ search command processes real disk files, exports and refuses overwrite (394.603185ms)
+✔ segmentation command processes CSV from disk, writes labels, invalid request fails (218.16211ms)
+✔ index real provided files; AND search rejects missing terms (4.062277ms)
+✔ phrase not equivalent to separate tokens; case insensitive (0.742744ms)
+✔ BM25 repeated term ranking and excerpts (0.568188ms)
+✔ Unicode text and phrase (0.622896ms)
+✔ Unicode width normalization (0.272378ms)
+✔ empty/punctuation query, invalid modes, limit (0.658709ms)
+✔ add remove clear are reflected in index (0.472335ms)
+✔ duplicate names and invalid imports do not mutate workspace (0.967429ms)
+✔ workspace round trip preserves content and ranking (0.836023ms)
+✔ file size guard and document count (19.557482ms)
+✔ CSV escapes quotes/newline and textual spreadsheet formulas (0.544381ms)
+✔ CSV formula with leading space is neutralized (0.298436ms)
+✔ quoted comma, escaped quote, multiline, CRLF, BOM (2.63499ms)
+✔ invalid CSV rejected: bad widths, unclosed quote, invalid closing quote, duplicate or empty header (0.506869ms)
+✔ numeric columns excludes IDs and missing values (0.377616ms)
+✔ known separated data clusters correctly into groups (1.692411ms)
+✔ deterministic output and scale independence (1.476495ms)
+✔ constant, missing, invalid, duplicate features and k rejected (0.449854ms)
+✔ too few distinct rows rejected (0.325063ms)
+✔ export preserves all rows and labels, escapes risky strings (0.906266ms)
+✔ cluster column name collision handled (0.569103ms)
+✔ negative numeric exports remain numbers but formula strings are escaped (0.515624ms)
+✔ decimal columns exclude hexadecimal and binary literals (0.269336ms)
+✔ spreadsheet injection via whitespace prefix escaped (0.236163ms)
+✔ document search UI flow: import, query, view, export, restore, remove, bad file, empty result (26.282049ms)
+✔ segmentation UI flow: own CSV, choose features, run, chart, export, changed settings, clear (14.713255ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1215.9522
